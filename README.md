@@ -48,7 +48,7 @@ Focused on large language model training, evaluation, and inference optimization
 My research focused on **question answering, domain adaptation, debiasing, and information retrieval**.
 
 **Research Highlights**
-- Published first-author research at **TACL, NAACL, AAAI, EMNLP, and Expert Systems with Applications**
+- Published first-author research at **TACL, NAACL, AAAI, and Expert Systems with Applications**
 - Developed a large-scale semantic retrieval system covering **500K+ documents / 1.7M passages**
 - Achieved a **5× latency reduction** while improving retrieval quality
 - Explored techniques for improving robustness and generalization in question answering systems
