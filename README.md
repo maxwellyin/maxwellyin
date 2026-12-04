@@ -59,7 +59,7 @@ My research focused on **question answering, domain adaptation, debiasing, and i
 
 ### 🎬 CineSeek — LLM-Powered Semantic Search
 
-🌐 [Live Demo](https://cineseek.maxwellyin.com) · 💻 [GitHub Repository](https://github.com/maxwellyin/cineseek-semantic-search)
+💻 [GitHub Repository](https://github.com/maxwellyin/cineseek-semantic-search)
 
 A production-style semantic search application designed to understand complex natural language queries.
 
